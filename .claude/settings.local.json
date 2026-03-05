@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:monitor-the-situation.com)",
+      "Bash(node:*)",
+      "Bash(npm create:*)",
+      "Bash(npx:*)",
+      "Bash(printf y\\\\n:*)",
+      "Bash(npm install:*)",
+      "Bash(curl:*)",
+      "Bash(npm run:*)",
+      "Bash(wrangler:*)"
+    ]
+  }
+}
